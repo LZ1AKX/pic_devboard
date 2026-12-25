@@ -508,6 +508,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:1N4148"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4148"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100V 0.15A standard switching diode, DO-35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?35*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N4148_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N4148_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PIC_LIBRARY:PIC16F18446"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1970,6 +2157,18 @@
 		(uuid "99528e91-4efe-407d-879e-21a123599ac0")
 	)
 	(rectangle
+		(start 99.06 57.15)
+		(end 173.99 102.87)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9f99efbf-682c-495c-ac5c-3c350de56292")
+	)
+	(rectangle
 		(start 17.78 17.78)
 		(end 93.98 74.93)
 		(stroke
@@ -2015,6 +2214,16 @@
 		)
 		(uuid "2328c76b-6a21-4e8f-b09b-da5c6afc1262")
 	)
+	(text "Relays\n"
+		(exclude_from_sim no)
+		(at 105.918 60.198 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "918f86e5-0bb9-4b49-8fb5-7cd99d44d0ba")
+	)
 	(text "LEDs"
 		(exclude_from_sim no)
 		(at 28.956 109.474 0)
@@ -2048,6 +2257,18 @@
 		(uuid "fc8378f3-2834-4874-8aae-77b83d63f1c5")
 	)
 	(junction
+		(at 166.37 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19d74a47-4a7f-4681-8d37-00d683dfa52b")
+	)
+	(junction
+		(at 151.13 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3092d732-4ab0-4e67-b845-8bdc5e7cadf2")
+	)
+	(junction
 		(at 45.72 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2058,6 +2279,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91862101-ca3e-44b3-9213-8e33e0f0fe14")
+	)
+	(junction
+		(at 114.3 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a83adf26-a75f-4c41-a150-8e5f514bf6de")
+	)
+	(junction
+		(at 129.54 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e607913d-7646-4abf-bdb4-f9760dce512c")
 	)
 	(wire
 		(pts
@@ -2071,6 +2304,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 90.17) (xy 129.54 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "187f56da-92ca-4987-aced-3b49e683151f")
+	)
+	(wire
+		(pts
 			(xy 82.55 39.37) (xy 81.28 39.37)
 		)
 		(stroke
@@ -2078,6 +2321,16 @@
 			(type default)
 		)
 		(uuid "1b3e49a4-912d-4abb-90c8-dbd050f2b70b")
+	)
+	(wire
+		(pts
+			(xy 129.54 87.63) (xy 129.54 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26584875-f85b-4220-9134-4d2fc6bafcd4")
 	)
 	(wire
 		(pts
@@ -2091,6 +2344,26 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 87.63) (xy 166.37 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d0fb50f-6545-433d-8401-0f7761f65724")
+	)
+	(wire
+		(pts
+			(xy 146.05 87.63) (xy 151.13 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409e8512-0107-41b7-9de6-5d072661519a")
+	)
+	(wire
+		(pts
 			(xy 54.61 62.23) (xy 58.42 62.23)
 		)
 		(stroke
@@ -2098,6 +2371,36 @@
 			(type default)
 		)
 		(uuid "4786a3c6-7238-4167-a962-92bb30533aa5")
+	)
+	(wire
+		(pts
+			(xy 160.02 90.17) (xy 166.37 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47c57eb9-c090-4e05-aebb-d9775c04f543")
+	)
+	(wire
+		(pts
+			(xy 143.51 95.25) (xy 147.32 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "484df385-28a9-435b-a123-602850792940")
+	)
+	(wire
+		(pts
+			(xy 125.73 87.63) (xy 129.54 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58d38a0d-0155-4747-9c0c-0492f586b71f")
 	)
 	(wire
 		(pts
@@ -2131,6 +2434,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 87.63) (xy 114.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b9628b9-be93-4142-ae4e-385b5cf0379a")
+	)
+	(wire
+		(pts
 			(xy 58.42 39.37) (xy 58.42 33.02)
 		)
 		(stroke
@@ -2158,16 +2471,6 @@
 			(type default)
 		)
 		(uuid "82b171de-3ab9-4536-9c22-2d32bfc550e6")
-	)
-	(wire
-		(pts
-			(xy 140.97 93.98) (xy 144.78 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "887aab6a-0088-4c86-bcae-f41b66f1661d")
 	)
 	(wire
 		(pts
@@ -2201,6 +2504,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 87.63) (xy 114.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a3a161c-63fd-4f3f-9b2e-baa47e52b62a")
+	)
+	(wire
+		(pts
+			(xy 154.94 87.63) (xy 151.13 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bc856dc-0310-480b-97fc-dba21725abc1")
+	)
+	(wire
+		(pts
 			(xy 82.55 39.37) (xy 82.55 33.02)
 		)
 		(stroke
@@ -2208,6 +2531,16 @@
 			(type default)
 		)
 		(uuid "a08fc1d9-7dcb-4e99-b815-22882b8ecc38")
+	)
+	(wire
+		(pts
+			(xy 162.56 87.63) (xy 166.37 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ee1449-a4cc-44a7-80dc-756bd8940253")
 	)
 	(wire
 		(pts
@@ -2231,13 +2564,23 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 99.06) (xy 157.48 99.06)
+			(xy 123.19 90.17) (xy 129.54 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b944e6f5-1e2d-494d-a621-e6295e64c86c")
+		(uuid "c44ccaa3-2a1c-45cf-85bb-b3e4c5fb759d")
+	)
+	(wire
+		(pts
+			(xy 151.13 87.63) (xy 151.13 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8b3dd58-f700-4339-a64f-aff2a1ddc6d2")
 	)
 	(wire
 		(pts
@@ -2251,6 +2594,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 87.63) (xy 114.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df3077de-f942-4f72-9c5f-8a5c852f345e")
+	)
+	(wire
+		(pts
 			(xy 102.87 39.37) (xy 106.68 39.37)
 		)
 		(stroke
@@ -2261,7 +2614,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 93.98) (xy 101.6 93.98)
+			(xy 106.68 95.25) (xy 110.49 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2271,13 +2624,23 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 99.06) (xy 114.3 99.06)
+			(xy 124.46 100.33) (xy 123.19 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ebf3c682-efca-4315-860d-cfb7a0a7670d")
+	)
+	(wire
+		(pts
+			(xy 166.37 90.17) (xy 166.37 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f29ab43e-a52a-4c43-b59f-fbdffa3b3d8f")
 	)
 	(wire
 		(pts
@@ -2449,16 +2812,6 @@
 		)
 		(uuid "c9946e39-8631-409f-ad43-03ec35ffd331")
 	)
-	(label "RB7"
-		(at 140.97 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce0473b1-a97f-4599-adb8-831639d8df83")
-	)
 	(label "RB5"
 		(at 81.28 59.69 0)
 		(effects
@@ -2470,7 +2823,7 @@
 		(uuid "ce7a71fc-be05-4a57-befa-248d456090b4")
 	)
 	(label "RB6"
-		(at 97.79 93.98 0)
+		(at 106.68 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2478,6 +2831,16 @@
 			(justify left bottom)
 		)
 		(uuid "dd9b5dd0-7f00-4503-8268-84063a826717")
+	)
+	(label "RB7"
+		(at 143.51 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f142f86c-ae47-4dd1-b4be-da8826c8def7")
 	)
 	(label "RA0_DAT"
 		(at 81.28 41.91 0)
@@ -2580,7 +2943,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 104.14 93.98 90)
+		(at 113.03 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2590,7 +2953,7 @@
 		(dnp no)
 		(uuid "0bd5ca45-e148-4ee1-b2ce-c6f07f077973")
 		(property "Reference" "R6"
-			(at 104.14 90.17 90)
+			(at 113.03 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2600,7 +2963,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 104.14 91.948 90)
+			(at 113.03 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2610,7 +2973,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 93.98 0)
+			(at 113.03 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 93.98 0)
+			(at 113.03 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2995,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 104.14 93.98 0)
+			(at 113.03 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2652,6 +3015,108 @@
 			(project "PIC DEVBOARD"
 				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 158.75 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10c27826-6eed-4b9b-b928-438d8cb99a36")
+		(property "Reference" "D6"
+			(at 158.75 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 158.75 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e40b71db-5c18-4b9e-a674-57dfbe8f6d91")
+		)
+		(pin "1"
+			(uuid "5b0a53d9-d4eb-477a-8d88-ca212059194b")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -2896,6 +3361,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 161.29 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fad2072-2330-459c-934d-2d9aec40bd3f")
+		(property "Reference" "#PWR015"
+			(at 167.64 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 164.338 100.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fa6bc53-a980-49cd-93a8-74d483d537cb")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 57.15 100.33 90)
 		(unit 1)
@@ -3053,6 +3596,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 121.92 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "256a0f0d-d53d-446f-a6cd-f1bee4177d8a")
+		(property "Reference" "D5"
+			(at 121.92 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 121.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a147cdfe-3de1-4b85-b1f7-a8134f31dd0f")
+		)
+		(pin "1"
+			(uuid "d350a390-0402-4f10-bd1b-4ef31cc598a9")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PIC_LIBRARY:PIC16F18446")
 		(at 69.85 50.8 0)
 		(unit 1)
@@ -3181,6 +3826,116 @@
 			(project "PIC DEVBOARD"
 				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:BC337")
+		(at 157.48 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27289dea-6c83-4c57-8649-fbe528d30be3")
+		(property "Reference" "Q2"
+			(at 162.56 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC337"
+			(at 162.56 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 162.56 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+			(at 157.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+			(at 157.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 157.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=C 2=B 3=E"
+			(at 157.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10225502-13d3-40b9-b37a-e63598536d90")
+		)
+		(pin "2"
+			(uuid "5d6bd033-03dd-4ee8-a818-bcce398a0c8c")
+		)
+		(pin "3"
+			(uuid "82dd1daf-0b34-4583-8d7b-713fe4e19646")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -3344,7 +4099,7 @@
 	)
 	(symbol
 		(lib_id "Relay:Relay_SPDT")
-		(at 113.03 74.93 90)
+		(at 121.92 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3355,7 +4110,7 @@
 		(fields_autoplaced yes)
 		(uuid "407231c9-f9ea-4ce1-b52b-b1eb76fa7ced")
 		(property "Reference" "K1"
-			(at 113.03 59.69 90)
+			(at 121.92 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3365,7 +4120,7 @@
 			)
 		)
 		(property "Value" "Relay_SPDT"
-			(at 113.03 62.23 90)
+			(at 121.92 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3375,7 +4130,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 63.5 0)
+			(at 123.19 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3387,7 +4142,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 113.03 74.93 0)
+			(at 121.92 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,7 +4153,7 @@
 			)
 		)
 		(property "Description" "Relay SPDT, monostable, EN50005"
-			(at 113.03 74.93 0)
+			(at 121.92 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,8 +4357,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Relay:Relay_SPDT")
+		(at 158.75 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a5ccb6e-171a-443c-ac55-13ae226bcfa3")
+		(property "Reference" "K2"
+			(at 158.75 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Relay_SPDT"
+			(at 158.75 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Relay SPDT, monostable, EN50005"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "5f16ecd0-79af-48db-9539-ee91b4b11ea5")
+		)
+		(pin "12"
+			(uuid "2585b8f1-610a-4c14-96a5-465d69120f79")
+		)
+		(pin "A1"
+			(uuid "c0bf906d-bfcb-4373-b500-c15ebcc8b9ab")
+		)
+		(pin "A2"
+			(uuid "7ad70efa-0190-46fc-ac4d-8e20226c2f4d")
+		)
+		(pin "14"
+			(uuid "8c79500a-161b-4553-859b-f651a037e8c6")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:BC337")
-		(at 111.76 93.98 0)
+		(at 120.65 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3614,7 +4459,7 @@
 		(fields_autoplaced yes)
 		(uuid "4fe911c5-7d9b-4e86-9f6d-6a1b20a05664")
 		(property "Reference" "Q1"
-			(at 116.84 92.7099 0)
+			(at 125.73 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3625,7 +4470,7 @@
 			)
 		)
 		(property "Value" "BC337"
-			(at 116.84 95.2499 0)
+			(at 125.73 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3636,7 +4481,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 116.84 95.885 0)
+			(at 125.73 97.155 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3649,7 +4494,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
-			(at 111.76 93.98 0)
+			(at 120.65 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3661,7 +4506,7 @@
 			)
 		)
 		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
-			(at 111.76 93.98 0)
+			(at 120.65 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3672,7 +4517,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 111.76 93.98 0)
+			(at 120.65 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3683,7 +4528,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 111.76 93.98 0)
+			(at 120.65 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4106,6 +4951,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 149.86 95.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88af3420-8a06-4348-ae81-6e43d10818b3")
+		(property "Reference" "R7"
+			(at 149.86 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 149.86 93.218 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 149.86 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0710c3bb-f2a3-4bbe-a6ce-674b048c2fa6")
+		)
+		(pin "1"
+			(uuid "962c4138-cc9d-43c7-b692-bd403452ed09")
+		)
+		(instances
+			(project "PIC DEVBOARD"
+				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 138.43 30.48 0)
 		(unit 1)
@@ -4345,8 +5269,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 147.32 93.98 90)
+		(lib_id "power:+5V")
+		(at 109.22 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4354,19 +5278,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "99730db6-7bc4-42c5-bf4c-8a6245ab6e4e")
-		(property "Reference" "R7"
-			(at 147.32 90.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 147.32 91.948 90)
+		(fields_autoplaced yes)
+		(uuid "997dd1c7-865b-4f91-9de1-baa8fc3be59d")
+		(property "Reference" "#PWR016"
+			(at 113.03 87.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4375,8 +5291,19 @@
 				)
 			)
 		)
+		(property "Value" "+5V"
+			(at 105.41 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" ""
-			(at 147.32 93.98 0)
+			(at 109.22 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4387,7 +5314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 93.98 0)
+			(at 109.22 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,8 +5324,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 147.32 93.98 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 109.22 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4407,17 +5334,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "f6d2da28-aea1-4ecb-bf02-e16e7afe65e0")
 		)
 		(pin "1"
-			(uuid "132b11ee-978f-4319-ab6c-40a6b11a62d3")
+			(uuid "35e8fbae-737d-4a6c-89ea-b0c70670f05e")
 		)
 		(instances
 			(project "PIC DEVBOARD"
 				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
-					(reference "R7")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -4496,174 +5420,6 @@
 			(project "PIC DEVBOARD"
 				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 158.75 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a6c9329f-005e-43f1-adc3-8b5c0768cae6")
-		(property "Reference" "#PWR015"
-			(at 165.1 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 161.798 99.06 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "173a5cd3-892e-4467-8389-e3e7552c7fb0")
-		)
-		(instances
-			(project "PIC DEVBOARD"
-				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Relay:Relay_SPDT")
-		(at 156.21 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "afb0e8ec-18fc-446d-9d36-343d4bb3d20e")
-		(property "Reference" "K2"
-			(at 156.21 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Relay_SPDT"
-			(at 156.21 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 156.21 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
-			(at 156.21 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "11"
-			(uuid "15905265-137d-4c52-a226-ab00975b8ed2")
-		)
-		(pin "12"
-			(uuid "0c12aa8c-ba27-4ce3-9b4d-84d6f2ac2ceb")
-		)
-		(pin "A1"
-			(uuid "3072bfda-851a-40f6-8f86-f52091733447")
-		)
-		(pin "A2"
-			(uuid "01319685-6857-4b77-9597-bea14fc4c184")
-		)
-		(pin "14"
-			(uuid "2edc5759-8b4c-408c-a396-d00020d196a1")
-		)
-		(instances
-			(project "PIC DEVBOARD"
-				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
-					(reference "K2")
 					(unit 1)
 				)
 			)
@@ -5085,7 +5841,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 115.57 99.06 90)
+		(at 124.46 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5095,7 +5851,7 @@
 		(dnp no)
 		(uuid "d6043696-721f-4921-a204-1a0076c434a0")
 		(property "Reference" "#PWR014"
-			(at 121.92 99.06 0)
+			(at 130.81 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5106,7 +5862,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 118.618 99.06 90)
+			(at 127.508 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5117,7 +5873,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 99.06 0)
+			(at 124.46 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5128,7 +5884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 99.06 0)
+			(at 124.46 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5139,7 +5895,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 99.06 0)
+			(at 124.46 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,8 +6246,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC337")
-		(at 154.94 93.98 0)
+		(lib_id "power:+5V")
+		(at 146.05 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5500,56 +6256,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ee7ba7e2-6395-4f5d-a62d-712198d1d532")
-		(property "Reference" "Q2"
-			(at 160.02 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC337"
-			(at 160.02 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 160.02 95.885 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
-			(at 154.94 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
-			(at 154.94 93.98 0)
+		(uuid "f759437b-a985-4170-961d-4e7273da94b9")
+		(property "Reference" "#PWR017"
+			(at 149.86 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5559,8 +6268,19 @@
 				)
 			)
 		)
-		(property "Sim.Device" "NPN"
-			(at 154.94 93.98 0)
+		(property "Value" "+5V"
+			(at 142.24 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5570,8 +6290,19 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 154.94 93.98 0)
+		(property "Datasheet" ""
+			(at 146.05 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5582,18 +6313,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "04946b1e-239f-457c-8841-984b57b16974")
-		)
-		(pin "2"
-			(uuid "43bf43f8-5cf8-487a-8993-78c5f2dbbd94")
-		)
-		(pin "3"
-			(uuid "09ccf885-c34b-4622-a38e-b8bcc618320b")
+			(uuid "d0ef1abe-f35e-4244-bae3-57a50bcf798d")
 		)
 		(instances
 			(project "PIC DEVBOARD"
 				(path "/e912cb14-29c9-48c9-b552-6b8d92b25225"
-					(reference "Q2")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
