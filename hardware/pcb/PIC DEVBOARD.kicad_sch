@@ -7,7 +7,7 @@
 	(title_block
 		(title "PIC16F18446 DEVELOPMENT BOARD")
 		(date "2026-12-25")
-		(company "Bulcom, Andrey Yanev")
+		(company "Андрей Янев")
 	)
 	(lib_symbols
 		(symbol "Device:C_Small"
@@ -2192,18 +2192,6 @@
 		)
 		(uuid "fd0acc31-fc6f-4da0-b74a-be0af2e4f49f")
 	)
-	(text "Булком"
-		(exclude_from_sim no)
-		(at 104.648 114.554 0)
-		(effects
-			(font
-				(face "Benzin-Semibold")
-				(size 3.81 3.81)
-				(color 132 0 0 1)
-			)
-		)
-		(uuid "1c0bcf62-2b13-4f1a-b8b0-95298e313998")
-	)
 	(text "MCU, Reset, Power"
 		(exclude_from_sim no)
 		(at 37.338 70.866 0)
@@ -2243,18 +2231,6 @@
 			)
 		)
 		(uuid "f64bc1ba-1e74-4a08-9d1c-0f019ecc4e15")
-	)
-	(text "Bulcom"
-		(exclude_from_sim no)
-		(at 103.886 108.966 0)
-		(effects
-			(font
-				(face "Benzin-Semibold")
-				(size 3.81 3.81)
-				(color 132 0 0 1)
-			)
-		)
-		(uuid "fc8378f3-2834-4874-8aae-77b83d63f1c5")
 	)
 	(junction
 		(at 166.37 87.63)
